@@ -54,7 +54,7 @@ export default function Favorites() {
               <div className="ebook-cover">
                 {favorite.ebook.cover_image ? (
                   <img
-                    src={`http://localhost:8000/storage/${favorite.ebook.cover_image}`}
+                    src={`/storage/${favorite.ebook.cover_image}`}
                     alt={favorite.ebook.title}
                     style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                   />

@@ -65,7 +65,7 @@ export default function History() {
             <div className="ebook-cover">
               {item.ebook.cover_image ? (
                 <img
-                  src={`http://localhost:8000/storage/${item.ebook.cover_image}`}
+                  src={`/storage/${item.ebook.cover_image}`}
                   alt={item.ebook.title}
                   style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                 />

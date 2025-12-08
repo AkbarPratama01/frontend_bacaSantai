@@ -121,13 +121,13 @@ export default function Reader() {
       <div className="reader-view">
         {ebook.format === 'pdf' ? (
           <PDFReader
-            fileUrl={`http://localhost:8000/storage/${ebook.file_path}`}
+            fileUrl={`/storage/${ebook.file_path}`}
             initialPage={progress.current_page}
             onProgress={updateProgress}
           />
         ) : ebook.format === 'epub' ? (
           <EPubReader
-            fileUrl={`http://localhost:8000/storage/${ebook.file_path}`}
+            fileUrl={`/storage/${ebook.file_path}`}
             initialLocation={progress.current_location}
             onProgress={updateProgress}
           />

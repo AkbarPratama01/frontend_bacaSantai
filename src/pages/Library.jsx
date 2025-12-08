@@ -55,7 +55,7 @@ export default function Library() {
             <div className="ebook-cover">
               {ebook.cover_image ? (
                 <img
-                  src={`http://localhost:8000/storage/${ebook.cover_image}`}
+                  src={`/storage/${ebook.cover_image}`}
                   alt={ebook.title}
                   style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                 />
